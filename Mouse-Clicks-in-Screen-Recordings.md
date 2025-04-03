@@ -16,20 +16,21 @@ macOS includes a built-in screen recorder with an option to highlight mouse clic
 
 ---
 
-## 2. Recording on Windows: SwordSoft Mousetrack or FlashBack Express  
+## 2. Recording on Windows: OBS Studio + SwordSoft Mousetrack or FlashBack Express  
 
 Windows does **not** have a built-in screen recorder with mouse click highlighting, but you can achieve this in two ways:  
 
-### Option 1: Use SwordSoft Mousetrack for Click Effects  
+### Option 1: Use **OBS Studio for Recording + SwordSoft Mousetrack for Mouse Click Effects**  
 
-[SwordSoft Mousetrack](http://www.swordsoft.idv.tw/mousetrack.html) is a **standalone tool** that highlights mouse clicks with visual effects. Unlike OBS Studio, it does not require additional software.  
+[SwordSoft Mousetrack](http://www.swordsoft.idv.tw/mousetrack.html) is a **mouse click visualizer**, NOT a screen recorder. You must use **OBS Studio** or any other screen recording software alongside it.  
 
 #### How to Enable Mouse Click Effects in SwordSoft Mousetrack:  
 1. **Download and Install** [SwordSoft Mousetrack](http://www.swordsoft.idv.tw/mousetrack.html).  
 2. Open the application.  
 3. In the settings, enable **"Mouse Click Effects."**  
 4. Customize the **color and size** of the click effects.  
-5. Start your screen recording, and SwordSoft Mousetrack will automatically overlay mouse click effects.  
+5. **Start screen recording using OBS Studio** or another recording tool.  
+6. While recording, **SwordSoft Mousetrack overlays mouse click effects** in real-time.  
 
 ### Video Tutorial for SwordSoft Mousetrack:  
 For a step-by-step guide, watch this tutorial:  
@@ -37,9 +38,9 @@ For a step-by-step guide, watch this tutorial:
 
 ---
 
-### Option 2: Use FlashBack Express for Built-in Mouse Click Highlighting  
+### Option 2: Use **FlashBack Express for Built-in Mouse Click Highlighting**  
 
-[FlashBack Express](https://www.flashbackrecorder.com/express/) is a **free screen recorder** with **built-in mouse click highlighting**.  
+[FlashBack Express](https://www.flashbackrecorder.com/express/) is a **free screen recorder** that has **built-in mouse click highlighting**, so you do not need a separate mouse tracking tool.  
 
 #### How to Enable Mouse Click Effects in FlashBack Express:  
 1. **Download and Install** [FlashBack Express](https://www.flashbackrecorder.com/express/).  
@@ -51,6 +52,6 @@ For a step-by-step guide, watch this tutorial:
 
 ### Video Tutorial for FlashBack Express:  
 For a step-by-step guide, watch this tutorial:  
-[(FlashBack Express Tutorial](https://img.youtube.com/vi/S0gYyCU3Uvw/0.jpg)](https://www.youtube.com/watch?v=S0gYyCU3Uvw)  
+[[FlashBack Express Tutorial](https://img.youtube.com/vi/S0gYyCU3Uvw/0.jpg)](https://www.youtube.com/watch?v=S0gYyCU3Uvw)  
 
 ---
